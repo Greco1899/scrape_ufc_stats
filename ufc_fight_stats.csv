@@ -1,68 +1,164 @@
 EVENT,BOUT,ROUND,FIGHTER,KD,SIG.STR.,SIG.STR. %,TOTAL STR.,TD,TD %,SUB.ATT,REV.,CTRL,HEAD,BODY,LEG,DISTANCE,CLINCH,GROUND
-UFC Fight Night: Prochazka vs. Stirling,Jiri Prochazka vs. Navajo Stirling,Round 1,Jiri Prochazka,0,11 of 25,44%,11 of 25,0 of 0,---,0,0,0:18,4 of 16,0 of 0,7 of 9,11 of 25,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jiri Prochazka vs. Navajo Stirling,Round 2,Jiri Prochazka,0,12 of 20,60%,15 of 23,0 of 0,---,0,0,0:00,7 of 15,0 of 0,5 of 5,11 of 19,1 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jiri Prochazka vs. Navajo Stirling,Round 1,Navajo Stirling,0,26 of 51,50%,27 of 53,0 of 0,---,0,0,0:00,1 of 13,4 of 10,21 of 28,26 of 51,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jiri Prochazka vs. Navajo Stirling,Round 2,Navajo Stirling,1,22 of 43,51%,24 of 45,0 of 0,---,0,0,0:08,7 of 23,5 of 6,10 of 14,17 of 37,3 of 4,2 of 2
-UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 1,Aljamain Sterling,0,11 of 38,28%,11 of 38,0 of 3,0%,0,0,0:00,5 of 24,2 of 6,4 of 8,11 of 38,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 2,Aljamain Sterling,0,13 of 30,43%,35 of 53,1 of 4,25%,0,0,1:33,3 of 19,9 of 10,1 of 1,9 of 24,4 of 6,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 3,Aljamain Sterling,0,8 of 25,32%,28 of 47,0 of 5,0%,0,0,1:59,3 of 16,3 of 6,2 of 3,8 of 23,0 of 2,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 1,Kevin Vallejos,0,10 of 36,27%,10 of 36,0 of 0,---,0,0,0:00,1 of 25,5 of 7,4 of 4,10 of 36,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 2,Kevin Vallejos,0,12 of 28,42%,31 of 48,0 of 0,---,0,0,0:49,8 of 21,3 of 6,1 of 1,10 of 26,1 of 1,1 of 1
-UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 3,Kevin Vallejos,0,15 of 30,50%,20 of 35,0 of 1,0%,0,0,0:09,7 of 21,4 of 5,4 of 4,15 of 30,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 1,Dan Hooker,0,30 of 68,44%,30 of 68,0 of 0,---,0,0,0:00,7 of 32,8 of 20,15 of 16,30 of 68,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 2,Dan Hooker,0,51 of 93,54%,64 of 106,0 of 0,---,0,0,0:00,34 of 73,4 of 6,13 of 14,48 of 89,3 of 4,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 3,Dan Hooker,0,65 of 120,54%,66 of 123,0 of 0,---,0,0,0:00,51 of 101,5 of 9,9 of 10,65 of 117,0 of 3,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 1,Brian Ortega,0,12 of 34,35%,12 of 34,1 of 2,50%,0,0,0:06,3 of 19,5 of 11,4 of 4,12 of 34,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 2,Brian Ortega,0,25 of 59,42%,27 of 61,0 of 5,0%,0,0,0:58,12 of 43,9 of 12,4 of 4,23 of 56,2 of 3,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 3,Brian Ortega,0,33 of 93,35%,34 of 94,1 of 4,25%,1,0,0:38,29 of 89,2 of 2,2 of 2,32 of 89,1 of 4,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 1,Kyoji Horiguchi,0,5 of 17,29%,18 of 30,1 of 1,100%,1,0,0:34,3 of 11,1 of 1,1 of 5,4 of 16,1 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 2,Kyoji Horiguchi,0,4 of 6,66%,53 of 59,0 of 0,---,0,0,0:00,3 of 4,0 of 0,1 of 2,4 of 6,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 3,Kyoji Horiguchi,0,8 of 17,47%,87 of 96,0 of 0,---,1,1,0:15,8 of 17,0 of 0,0 of 0,7 of 16,1 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 1,Asu Almabayev,0,5 of 19,26%,6 of 20,1 of 1,100%,0,0,1:17,1 of 12,1 of 1,3 of 6,5 of 19,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 2,Asu Almabayev,0,0 of 3,0%,7 of 11,3 of 4,75%,0,0,4:34,0 of 3,0 of 0,0 of 0,0 of 3,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 3,Asu Almabayev,0,3 of 9,33%,9 of 18,3 of 4,75%,0,0,3:52,1 of 6,1 of 1,1 of 2,2 of 7,1 of 2,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 1,Jared Cannonier,0,11 of 39,28%,12 of 40,0 of 0,---,0,0,0:03,6 of 33,3 of 3,2 of 3,11 of 39,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 2,Jared Cannonier,0,3 of 13,23%,5 of 17,0 of 0,---,0,0,0:00,2 of 9,0 of 2,1 of 2,3 of 13,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 3,Jared Cannonier,0,6 of 21,28%,8 of 23,0 of 0,---,0,0,0:00,5 of 17,1 of 4,0 of 0,6 of 21,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 1,Ikram Aliskerov,0,30 of 59,50%,30 of 60,0 of 0,---,0,0,0:03,15 of 39,11 of 16,4 of 4,27 of 55,3 of 4,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 2,Ikram Aliskerov,0,4 of 10,40%,18 of 26,2 of 2,100%,2,0,3:17,2 of 7,1 of 2,1 of 1,4 of 10,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 3,Ikram Aliskerov,0,5 of 10,50%,22 of 28,2 of 4,50%,1,0,3:35,4 of 9,1 of 1,0 of 0,4 of 9,1 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 1,Aleksandre Topuria,0,18 of 37,48%,18 of 37,0 of 0,---,0,0,0:00,17 of 36,0 of 0,1 of 1,18 of 37,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 2,Aleksandre Topuria,0,24 of 51,47%,24 of 51,0 of 0,---,0,0,0:00,17 of 41,1 of 2,6 of 8,21 of 48,3 of 3,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 3,Aleksandre Topuria,0,23 of 61,37%,25 of 63,0 of 0,---,0,0,0:06,13 of 48,5 of 6,5 of 7,20 of 56,3 of 5,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 1,Santiago Luna,0,40 of 121,33%,45 of 128,0 of 1,0%,0,0,0:00,27 of 107,7 of 8,6 of 6,36 of 111,4 of 10,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 2,Santiago Luna,0,55 of 137,40%,64 of 147,0 of 0,---,0,0,0:00,42 of 121,3 of 5,10 of 11,51 of 129,4 of 8,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 3,Santiago Luna,0,47 of 105,44%,50 of 108,0 of 0,---,0,0,0:00,42 of 97,2 of 4,3 of 4,43 of 101,4 of 4,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 1,Shamil Gaziev,0,8 of 17,47%,10 of 19,0 of 0,---,0,0,1:11,3 of 11,5 of 6,0 of 0,4 of 11,4 of 6,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 2,Shamil Gaziev,0,4 of 16,25%,15 of 27,0 of 0,---,0,0,0:48,3 of 15,1 of 1,0 of 0,4 of 15,0 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 3,Shamil Gaziev,0,3 of 9,33%,6 of 13,0 of 0,---,0,0,0:43,2 of 5,0 of 3,1 of 1,2 of 7,1 of 2,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 1,Tallison Teixeira,0,18 of 37,48%,33 of 53,0 of 0,---,0,0,0:00,2 of 11,8 of 18,8 of 8,17 of 35,1 of 2,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 2,Tallison Teixeira,0,16 of 45,35%,25 of 56,0 of 0,---,0,0,0:00,1 of 18,5 of 14,10 of 13,16 of 43,0 of 2,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 3,Tallison Teixeira,0,13 of 32,40%,22 of 41,0 of 1,0%,0,0,0:00,3 of 12,7 of 14,3 of 6,12 of 31,1 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 1,Amir Albazi,0,23 of 40,57%,23 of 40,1 of 2,50%,0,0,0:05,13 of 26,4 of 6,6 of 8,22 of 38,1 of 2,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 2,Amir Albazi,0,2 of 5,40%,27 of 34,3 of 4,75%,0,1,2:38,2 of 5,0 of 0,0 of 0,2 of 5,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 3,Amir Albazi,0,4 of 6,66%,30 of 38,3 of 4,75%,1,0,3:36,3 of 4,1 of 1,0 of 1,3 of 5,1 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 1,Alessandro Costa,0,7 of 30,23%,7 of 30,0 of 0,---,0,0,0:00,4 of 23,1 of 1,2 of 6,7 of 30,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 2,Alessandro Costa,1,6 of 12,50%,48 of 70,5 of 5,100%,0,0,1:49,5 of 11,1 of 1,0 of 0,5 of 9,1 of 3,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 3,Alessandro Costa,0,0 of 4,0%,2 of 6,0 of 0,---,0,0,0:00,0 of 3,0 of 0,0 of 1,0 of 3,0 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 1,Jake Matthews,0,9 of 40,22%,9 of 43,1 of 1,100%,0,0,0:21,5 of 36,4 of 4,0 of 0,8 of 38,1 of 2,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 2,Jake Matthews,0,5 of 17,29%,16 of 28,0 of 0,---,1,0,0:00,4 of 15,1 of 2,0 of 0,5 of 17,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 3,Jake Matthews,0,4 of 14,28%,27 of 40,0 of 0,---,0,0,0:11,4 of 14,0 of 0,0 of 0,3 of 11,1 of 3,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 1,Tahir Abdullayev,0,18 of 43,41%,24 of 52,1 of 1,100%,0,1,1:19,15 of 37,1 of 1,2 of 5,12 of 35,3 of 3,3 of 5
-UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 2,Tahir Abdullayev,0,14 of 23,60%,27 of 39,2 of 3,66%,0,0,3:44,12 of 21,1 of 1,1 of 1,6 of 13,2 of 3,6 of 7
-UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 3,Tahir Abdullayev,0,0 of 6,0%,12 of 22,2 of 3,66%,0,0,3:59,0 of 5,0 of 1,0 of 0,0 of 4,0 of 0,0 of 2
-UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 1,Nikolas Motta,0,0 of 1,0%,0 of 1,0 of 0,---,0,0,0:00,0 of 1,0 of 0,0 of 0,0 of 1,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 2,Nikolas Motta,1,7 of 44,15%,12 of 49,0 of 0,---,0,0,0:06,5 of 42,1 of 1,1 of 1,4 of 39,0 of 0,3 of 5
-UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 3,Nikolas Motta,0,7 of 40,17%,7 of 40,0 of 0,---,0,0,0:00,5 of 38,2 of 2,0 of 0,7 of 39,0 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 1,Dom Mar Fan,0,7 of 11,63%,56 of 80,2 of 2,100%,0,0,4:45,7 of 11,0 of 0,0 of 0,0 of 1,0 of 0,7 of 10
-UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 2,Dom Mar Fan,0,29 of 53,54%,32 of 56,0 of 4,0%,0,0,0:43,19 of 41,6 of 8,4 of 4,26 of 48,3 of 5,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 3,Dom Mar Fan,0,23 of 46,50%,23 of 46,2 of 3,66%,0,0,0:33,19 of 40,3 of 5,1 of 1,23 of 45,0 of 0,0 of 1
-UFC Fight Night: Prochazka vs. Stirling,Diyar Nurgozhay vs. Alik Lorenz,Round 1,Diyar Nurgozhay,0,23 of 38,60%,40 of 64,2 of 5,40%,0,0,2:36,11 of 23,7 of 8,5 of 7,16 of 27,3 of 5,4 of 6
-UFC Fight Night: Prochazka vs. Stirling,Diyar Nurgozhay vs. Alik Lorenz,Round 2,Diyar Nurgozhay,1,14 of 18,77%,21 of 30,0 of 0,---,0,0,0:15,14 of 18,0 of 0,0 of 0,1 of 2,0 of 0,13 of 16
-UFC Fight Night: Prochazka vs. Stirling,Diyar Nurgozhay vs. Alik Lorenz,Round 1,Alik Lorenz,0,16 of 37,43%,20 of 42,0 of 0,---,0,0,0:00,15 of 35,0 of 1,1 of 1,16 of 36,0 of 1,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Diyar Nurgozhay vs. Alik Lorenz,Round 2,Alik Lorenz,0,2 of 2,100%,2 of 3,0 of 0,---,0,0,0:00,2 of 2,0 of 0,0 of 0,2 of 2,0 of 0,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Shoaib Yousaf vs. John Mitchell,Round 1,Shoaib Yousaf,0,16 of 38,42%,20 of 42,0 of 1,0%,0,0,0:13,7 of 28,3 of 3,6 of 7,14 of 35,2 of 3,0 of 0
-UFC Fight Night: Prochazka vs. Stirling,Shoaib Yousaf vs. John Mitchell,Round 1,John Mitchell,1,26 of 35,74%,28 of 37,0 of 1,0%,0,0,0:46,19 of 28,6 of 6,1 of 1,24 of 33,1 of 1,1 of 1
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 1,Israel Adesanya,0,19 of 28,67%,19 of 28,0 of 0,---,0,0,0:00,2 of 10,8 of 8,9 of 10,19 of 28,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 2,Israel Adesanya,0,21 of 44,47%,24 of 47,0 of 0,---,0,0,0:00,6 of 22,6 of 9,9 of 13,21 of 44,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 3,Israel Adesanya,0,30 of 51,58%,31 of 52,0 of 0,---,0,0,0:00,13 of 29,8 of 12,9 of 10,28 of 49,2 of 2,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 4,Israel Adesanya,0,26 of 47,55%,26 of 48,0 of 0,---,0,0,0:00,13 of 31,5 of 7,8 of 9,25 of 46,1 of 1,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 5,Israel Adesanya,0,18 of 32,56%,20 of 35,0 of 0,---,0,0,0:00,6 of 18,4 of 5,8 of 9,18 of 32,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 1,Roman Kopylov,0,7 of 20,35%,7 of 20,0 of 0,---,0,0,0:00,2 of 11,3 of 5,2 of 4,7 of 20,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 2,Roman Kopylov,0,15 of 32,46%,19 of 38,1 of 1,100%,0,0,0:34,10 of 24,4 of 7,1 of 1,12 of 28,0 of 0,3 of 4
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 3,Roman Kopylov,0,13 of 29,44%,15 of 32,0 of 1,0%,0,0,0:00,7 of 18,5 of 10,1 of 1,13 of 29,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 4,Roman Kopylov,0,26 of 47,55%,26 of 47,1 of 1,100%,0,0,0:11,20 of 39,6 of 8,0 of 0,19 of 39,7 of 8,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Israel Adesanya vs. Roman Kopylov,Round 5,Roman Kopylov,0,15 of 31,48%,22 of 39,3 of 3,100%,0,0,1:07,8 of 21,5 of 7,2 of 3,13 of 28,0 of 0,2 of 3
+UFC Fight Night: Adesanya vs. Kopylov,Ian Machado Garry vs. Yaroslav Amosov,Round 1,Ian Machado Garry,0,7 of 20,35%,14 of 27,0 of 0,---,0,0,0:00,1 of 12,3 of 4,3 of 4,7 of 20,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Ian Machado Garry vs. Yaroslav Amosov,Round 2,Ian Machado Garry,0,5 of 11,45%,9 of 15,0 of 0,---,0,1,0:04,1 of 7,1 of 1,3 of 3,4 of 10,0 of 0,1 of 1
+UFC Fight Night: Adesanya vs. Kopylov,Ian Machado Garry vs. Yaroslav Amosov,Round 3,Ian Machado Garry,0,12 of 17,70%,33 of 38,0 of 0,---,1,0,0:00,3 of 8,7 of 7,2 of 2,11 of 16,1 of 1,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Ian Machado Garry vs. Yaroslav Amosov,Round 4,Ian Machado Garry,0,26 of 43,60%,39 of 56,0 of 0,---,1,0,0:16,21 of 35,2 of 4,3 of 4,17 of 34,0 of 0,9 of 9
+UFC Fight Night: Adesanya vs. Kopylov,Ian Machado Garry vs. Yaroslav Amosov,Round 1,Yaroslav Amosov,0,5 of 17,29%,9 of 22,2 of 6,33%,0,0,2:03,3 of 13,1 of 2,1 of 2,5 of 17,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Ian Machado Garry vs. Yaroslav Amosov,Round 2,Yaroslav Amosov,0,1 of 13,7%,9 of 24,2 of 3,66%,0,0,2:13,0 of 11,0 of 1,1 of 1,1 of 13,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Ian Machado Garry vs. Yaroslav Amosov,Round 3,Yaroslav Amosov,0,3 of 13,23%,4 of 17,4 of 7,57%,0,0,2:49,3 of 13,0 of 0,0 of 0,3 of 13,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Ian Machado Garry vs. Yaroslav Amosov,Round 4,Yaroslav Amosov,0,7 of 27,25%,7 of 27,0 of 3,0%,0,0,0:16,5 of 22,0 of 1,2 of 4,7 of 27,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Luke Riley vs. Gabriel Santos,Round 1,Luke Riley,0,39 of 61,63%,43 of 65,0 of 0,---,0,0,0:00,23 of 45,14 of 14,2 of 2,37 of 59,2 of 2,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Luke Riley vs. Gabriel Santos,Round 2,Luke Riley,0,22 of 39,56%,23 of 42,0 of 0,---,0,0,0:00,16 of 33,6 of 6,0 of 0,18 of 32,4 of 7,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Luke Riley vs. Gabriel Santos,Round 3,Luke Riley,0,26 of 67,38%,26 of 67,0 of 0,---,0,0,0:00,22 of 62,2 of 3,2 of 2,26 of 67,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Luke Riley vs. Gabriel Santos,Round 1,Gabriel Santos,0,19 of 41,46%,26 of 48,2 of 4,50%,0,0,1:17,12 of 29,3 of 5,4 of 7,16 of 38,1 of 1,2 of 2
+UFC Fight Night: Adesanya vs. Kopylov,Luke Riley vs. Gabriel Santos,Round 2,Gabriel Santos,0,18 of 24,75%,34 of 40,2 of 4,50%,0,0,3:05,13 of 17,3 of 5,2 of 2,11 of 16,4 of 5,3 of 3
+UFC Fight Night: Adesanya vs. Kopylov,Luke Riley vs. Gabriel Santos,Round 3,Gabriel Santos,0,15 of 32,46%,15 of 32,0 of 1,0%,0,0,0:00,7 of 21,6 of 7,2 of 4,15 of 31,0 of 1,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Levan Chokheli vs. Islam Dulatov,Round 1,Levan Chokheli,1,20 of 40,50%,25 of 45,1 of 1,100%,0,0,1:59,11 of 29,2 of 3,7 of 8,16 of 29,0 of 0,4 of 11
+UFC Fight Night: Adesanya vs. Kopylov,Levan Chokheli vs. Islam Dulatov,Round 2,Levan Chokheli,0,20 of 45,44%,20 of 45,1 of 1,100%,0,0,0:56,16 of 38,2 of 5,2 of 2,19 of 42,1 of 3,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Levan Chokheli vs. Islam Dulatov,Round 3,Levan Chokheli,0,24 of 41,58%,28 of 46,1 of 1,100%,0,1,0:35,15 of 27,4 of 7,5 of 7,21 of 36,0 of 0,3 of 5
+UFC Fight Night: Adesanya vs. Kopylov,Levan Chokheli vs. Islam Dulatov,Round 1,Islam Dulatov,0,12 of 31,38%,33 of 64,0 of 0,---,0,0,0:00,10 of 27,2 of 4,0 of 0,11 of 29,1 of 2,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Levan Chokheli vs. Islam Dulatov,Round 2,Islam Dulatov,0,22 of 51,43%,23 of 53,0 of 0,---,0,0,0:00,16 of 42,4 of 6,2 of 3,20 of 49,2 of 2,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Levan Chokheli vs. Islam Dulatov,Round 3,Islam Dulatov,0,6 of 23,26%,17 of 36,0 of 0,---,1,1,0:17,6 of 22,0 of 1,0 of 0,6 of 23,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Mairon Santos vs. Akbar Abdullaev,Round 1,Mairon Santos,0,11 of 33,33%,11 of 33,0 of 0,---,0,0,0:10,8 of 28,1 of 2,2 of 3,8 of 29,3 of 4,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Mairon Santos vs. Akbar Abdullaev,Round 2,Mairon Santos,1,1 of 10,10%,1 of 10,0 of 0,---,0,0,0:00,1 of 10,0 of 0,0 of 0,1 of 10,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Mairon Santos vs. Akbar Abdullaev,Round 1,Akbar Abdullaev,0,39 of 63,61%,42 of 69,1 of 2,50%,0,0,0:45,25 of 46,12 of 14,2 of 3,34 of 55,5 of 5,0 of 3
+UFC Fight Night: Adesanya vs. Kopylov,Mairon Santos vs. Akbar Abdullaev,Round 2,Akbar Abdullaev,0,4 of 10,40%,4 of 10,0 of 0,---,0,0,0:00,1 of 5,1 of 2,2 of 3,4 of 10,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Magomed Tuchalov vs. Ion Cutelaba,Round 1,Magomed Tuchalov,0,7 of 17,41%,8 of 18,1 of 1,100%,0,0,0:20,2 of 12,1 of 1,4 of 4,6 of 16,1 of 1,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Magomed Tuchalov vs. Ion Cutelaba,Round 2,Magomed Tuchalov,0,13 of 26,50%,22 of 35,1 of 4,25%,0,0,0:45,9 of 20,2 of 4,2 of 2,9 of 21,4 of 5,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Magomed Tuchalov vs. Ion Cutelaba,Round 3,Magomed Tuchalov,0,14 of 32,43%,20 of 39,1 of 1,100%,0,0,0:44,12 of 28,2 of 4,0 of 0,13 of 31,1 of 1,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Magomed Tuchalov vs. Ion Cutelaba,Round 1,Ion Cutelaba,0,9 of 40,22%,9 of 40,0 of 1,0%,0,0,0:00,3 of 17,1 of 4,5 of 19,8 of 37,1 of 3,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Magomed Tuchalov vs. Ion Cutelaba,Round 2,Ion Cutelaba,0,12 of 47,25%,27 of 62,0 of 3,0%,0,0,0:46,2 of 30,9 of 11,1 of 6,6 of 35,6 of 12,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Magomed Tuchalov vs. Ion Cutelaba,Round 3,Ion Cutelaba,0,24 of 70,34%,44 of 91,0 of 1,0%,0,1,1:08,17 of 62,6 of 7,1 of 1,14 of 58,9 of 11,1 of 1
+UFC Fight Night: Adesanya vs. Kopylov,Uran Satybaldiev vs. Ivan Gnizditskiy,Round 1,Uran Satybaldiev,0,16 of 40,40%,28 of 55,2 of 2,100%,0,0,2:55,11 of 31,1 of 2,4 of 7,9 of 27,0 of 2,7 of 11
+UFC Fight Night: Adesanya vs. Kopylov,Uran Satybaldiev vs. Ivan Gnizditskiy,Round 2,Uran Satybaldiev,0,18 of 33,54%,26 of 46,2 of 2,100%,0,1,1:23,16 of 31,1 of 1,1 of 1,2 of 12,0 of 0,16 of 21
+UFC Fight Night: Adesanya vs. Kopylov,Uran Satybaldiev vs. Ivan Gnizditskiy,Round 1,Ivan Gnizditskiy,0,14 of 23,60%,20 of 29,0 of 0,---,0,0,0:00,5 of 11,6 of 9,3 of 3,13 of 21,1 of 2,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Uran Satybaldiev vs. Ivan Gnizditskiy,Round 2,Ivan Gnizditskiy,0,8 of 18,44%,31 of 47,0 of 0,---,1,1,1:56,6 of 14,2 of 4,0 of 0,4 of 13,0 of 0,4 of 5
+UFC Fight Night: Adesanya vs. Kopylov,Abdul Hussein vs. Hecher Sosa,Round 1,Abdul Hussein,0,27 of 63,42%,36 of 72,0 of 2,0%,0,0,0:22,17 of 47,8 of 11,2 of 5,22 of 53,5 of 10,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Abdul Hussein vs. Hecher Sosa,Round 2,Abdul Hussein,0,29 of 51,56%,34 of 57,3 of 6,50%,0,0,2:12,16 of 35,8 of 11,5 of 5,22 of 41,7 of 10,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Abdul Hussein vs. Hecher Sosa,Round 3,Abdul Hussein,0,37 of 69,53%,39 of 74,3 of 5,60%,0,0,1:32,22 of 45,6 of 7,9 of 17,27 of 53,10 of 16,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Abdul Hussein vs. Hecher Sosa,Round 1,Hecher Sosa,0,25 of 75,33%,32 of 83,0 of 0,---,0,0,0:11,16 of 60,4 of 7,5 of 8,19 of 65,6 of 10,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Abdul Hussein vs. Hecher Sosa,Round 2,Hecher Sosa,0,24 of 60,40%,31 of 70,0 of 0,---,0,0,0:06,15 of 47,3 of 5,6 of 8,19 of 50,5 of 10,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Abdul Hussein vs. Hecher Sosa,Round 3,Hecher Sosa,0,16 of 57,28%,20 of 63,0 of 0,---,0,0,0:00,13 of 49,2 of 6,1 of 2,12 of 46,4 of 11,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Mateusz Rebecki vs. Elves Brener,Round 1,Mateusz Rebecki,0,12 of 24,50%,19 of 33,1 of 3,33%,0,0,2:54,11 of 21,0 of 0,1 of 3,6 of 18,2 of 2,4 of 4
+UFC Fight Night: Adesanya vs. Kopylov,Mateusz Rebecki vs. Elves Brener,Round 2,Mateusz Rebecki,0,1 of 4,25%,7 of 12,1 of 2,50%,0,0,1:38,1 of 4,0 of 0,0 of 0,1 of 3,0 of 0,0 of 1
+UFC Fight Night: Adesanya vs. Kopylov,Mateusz Rebecki vs. Elves Brener,Round 1,Elves Brener,0,17 of 29,58%,36 of 50,0 of 0,---,0,0,0:04,6 of 16,3 of 4,8 of 9,14 of 26,3 of 3,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Mateusz Rebecki vs. Elves Brener,Round 2,Elves Brener,0,32 of 50,64%,54 of 77,2 of 2,100%,1,0,1:51,30 of 47,1 of 2,1 of 1,2 of 6,1 of 3,29 of 41
+UFC Fight Night: Adesanya vs. Kopylov,Modestino Rodrigues vs. Matthieu Letho-Duclos,Round 1,Modestino Rodrigues,1,26 of 76,34%,28 of 78,0 of 1,0%,0,0,0:15,14 of 57,2 of 4,10 of 15,24 of 70,2 of 5,0 of 1
+UFC Fight Night: Adesanya vs. Kopylov,Modestino Rodrigues vs. Matthieu Letho-Duclos,Round 2,Modestino Rodrigues,0,8 of 31,25%,18 of 44,0 of 2,0%,0,0,0:00,5 of 25,1 of 2,2 of 4,7 of 29,1 of 2,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Modestino Rodrigues vs. Matthieu Letho-Duclos,Round 3,Modestino Rodrigues,0,4 of 15,26%,21 of 34,1 of 1,100%,3,0,0:31,3 of 12,0 of 1,1 of 2,4 of 15,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Modestino Rodrigues vs. Matthieu Letho-Duclos,Round 1,Matthieu Letho-Duclos,0,29 of 59,49%,29 of 59,0 of 0,---,0,0,0:00,18 of 46,5 of 6,6 of 7,28 of 58,1 of 1,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Modestino Rodrigues vs. Matthieu Letho-Duclos,Round 2,Matthieu Letho-Duclos,0,20 of 35,57%,50 of 84,0 of 1,0%,0,0,2:43,8 of 21,6 of 8,6 of 6,15 of 28,0 of 0,5 of 7
+UFC Fight Night: Adesanya vs. Kopylov,Modestino Rodrigues vs. Matthieu Letho-Duclos,Round 3,Matthieu Letho-Duclos,0,10 of 25,40%,62 of 95,0 of 2,0%,0,0,3:19,8 of 21,1 of 3,1 of 1,6 of 16,0 of 0,4 of 9
+UFC Fight Night: Adesanya vs. Kopylov,Bruno Silva vs. Jafel Filho,Round 1,Bruno Silva,0,5 of 12,41%,7 of 22,1 of 1,100%,0,0,1:41,2 of 9,2 of 2,1 of 1,4 of 11,1 of 1,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Bruno Silva vs. Jafel Filho,Round 1,Jafel Filho,0,7 of 18,38%,31 of 47,0 of 1,0%,2,0,0:00,3 of 11,4 of 6,0 of 1,3 of 13,4 of 5,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Pavel Andrusca vs. Mahammadali Osmanli,Round 1,Pavel Andrusca,0,14 of 23,60%,24 of 34,3 of 8,37%,0,0,3:22,13 of 22,1 of 1,0 of 0,7 of 12,3 of 5,4 of 6
+UFC Fight Night: Adesanya vs. Kopylov,Pavel Andrusca vs. Mahammadali Osmanli,Round 2,Pavel Andrusca,0,13 of 32,40%,21 of 42,2 of 8,25%,0,0,3:28,11 of 28,1 of 3,1 of 1,8 of 23,4 of 8,1 of 1
+UFC Fight Night: Adesanya vs. Kopylov,Pavel Andrusca vs. Mahammadali Osmanli,Round 3,Pavel Andrusca,0,7 of 23,30%,15 of 35,3 of 9,33%,0,0,2:57,6 of 22,0 of 0,1 of 1,2 of 18,5 of 5,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Pavel Andrusca vs. Mahammadali Osmanli,Round 1,Mahammadali Osmanli,1,14 of 35,40%,70 of 108,0 of 0,---,1,0,0:09,8 of 25,6 of 9,0 of 1,2 of 18,7 of 10,5 of 7
+UFC Fight Night: Adesanya vs. Kopylov,Pavel Andrusca vs. Mahammadali Osmanli,Round 2,Mahammadali Osmanli,0,17 of 39,43%,55 of 82,0 of 2,0%,0,0,0:00,8 of 28,9 of 11,0 of 0,10 of 31,7 of 8,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Pavel Andrusca vs. Mahammadali Osmanli,Round 3,Mahammadali Osmanli,0,10 of 27,37%,35 of 57,0 of 1,0%,0,0,0:00,5 of 21,5 of 6,0 of 0,7 of 23,3 of 4,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Marco Tulio vs. JunYong Park,Round 1,Marco Tulio,0,12 of 31,38%,20 of 41,0 of 0,---,0,0,0:00,5 of 24,7 of 7,0 of 0,12 of 31,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Marco Tulio vs. JunYong Park,Round 2,Marco Tulio,0,15 of 33,45%,26 of 47,0 of 0,---,0,0,0:41,5 of 23,9 of 9,1 of 1,14 of 26,1 of 1,0 of 6
+UFC Fight Night: Adesanya vs. Kopylov,Marco Tulio vs. JunYong Park,Round 3,Marco Tulio,0,0 of 2,0%,2 of 4,0 of 0,---,0,0,0:00,0 of 1,0 of 1,0 of 0,0 of 2,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Marco Tulio vs. JunYong Park,Round 1,JunYong Park,0,8 of 21,38%,11 of 26,1 of 2,50%,1,0,3:09,7 of 19,1 of 2,0 of 0,8 of 21,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Marco Tulio vs. JunYong Park,Round 2,JunYong Park,0,8 of 25,32%,16 of 36,4 of 5,80%,0,0,2:29,8 of 24,0 of 1,0 of 0,5 of 18,0 of 1,3 of 6
+UFC Fight Night: Adesanya vs. Kopylov,Marco Tulio vs. JunYong Park,Round 3,JunYong Park,0,15 of 23,65%,48 of 66,1 of 1,100%,0,0,4:43,15 of 23,0 of 0,0 of 0,0 of 4,0 of 0,15 of 19
+UFC Fight Night: Adesanya vs. Kopylov,Anvarbek Daniyalbekov vs. Robert Bryczek,Round 1,Anvarbek Daniyalbekov,0,32 of 57,56%,49 of 75,2 of 4,50%,0,0,2:15,8 of 30,5 of 8,19 of 19,31 of 53,0 of 3,1 of 1
+UFC Fight Night: Adesanya vs. Kopylov,Anvarbek Daniyalbekov vs. Robert Bryczek,Round 2,Anvarbek Daniyalbekov,0,26 of 36,72%,67 of 83,0 of 1,0%,0,0,3:50,19 of 29,1 of 1,6 of 6,17 of 26,2 of 3,7 of 7
+UFC Fight Night: Adesanya vs. Kopylov,Anvarbek Daniyalbekov vs. Robert Bryczek,Round 3,Anvarbek Daniyalbekov,0,25 of 50,50%,60 of 91,1 of 2,50%,0,0,3:46,15 of 40,2 of 2,8 of 8,17 of 39,1 of 3,7 of 8
+UFC Fight Night: Adesanya vs. Kopylov,Anvarbek Daniyalbekov vs. Robert Bryczek,Round 1,Robert Bryczek,0,6 of 28,21%,8 of 32,0 of 0,---,0,0,0:00,5 of 26,1 of 2,0 of 0,5 of 27,1 of 1,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Anvarbek Daniyalbekov vs. Robert Bryczek,Round 2,Robert Bryczek,0,1 of 5,20%,7 of 13,1 of 2,50%,0,0,0:19,1 of 5,0 of 0,0 of 0,1 of 5,0 of 0,0 of 0
+UFC Fight Night: Adesanya vs. Kopylov,Anvarbek Daniyalbekov vs. Robert Bryczek,Round 3,Robert Bryczek,0,8 of 19,42%,12 of 25,0 of 1,0%,0,0,0:05,2 of 13,5 of 5,1 of 1,8 of 18,0 of 0,0 of 1
+UFC 1: The Beginning,Royce Gracie vs. Gerard Gordeau,Round 1,Royce Gracie,0,1 of 2,50%,3 of 4,1 of 3,33%,1,0,--,1 of 1,0 of 0,0 of 1,0 of 1,0 of 0,1 of 1
+UFC 1: The Beginning,Royce Gracie vs. Gerard Gordeau,Round 1,Gerard Gordeau,0,0 of 0,---,0 of 0,0 of 0,---,0,0,--,0 of 0,0 of 0,0 of 0,0 of 0,0 of 0,0 of 0
+UFC 1: The Beginning,Jason DeLucia vs. Trent Jenkins,Round 1,Jason DeLucia,0,3 of 9,33%,3 of 9,1 of 2,50%,1,0,--,3 of 7,0 of 1,0 of 1,3 of 9,0 of 0,0 of 0
+UFC 1: The Beginning,Jason DeLucia vs. Trent Jenkins,Round 1,Trent Jenkins,0,1 of 7,14%,1 of 7,0 of 0,---,0,0,--,0 of 5,0 of 1,1 of 1,1 of 7,0 of 0,0 of 0
+UFC 1: The Beginning,Royce Gracie vs. Ken Shamrock,Round 1,Royce Gracie,0,0 of 0,---,12 of 12,0 of 1,0%,1,1,--,0 of 0,0 of 0,0 of 0,0 of 0,0 of 0,0 of 0
+UFC 1: The Beginning,Royce Gracie vs. Ken Shamrock,Round 1,Ken Shamrock,0,0 of 0,---,0 of 0,0 of 1,0%,0,0,--,0 of 0,0 of 0,0 of 0,0 of 0,0 of 0,0 of 0
+UFC 1: The Beginning,Gerard Gordeau vs. Kevin Rosier,Round 1,Gerard Gordeau,1,11 of 17,64%,11 of 17,0 of 0,---,0,0,--,7 of 13,1 of 1,3 of 3,5 of 8,0 of 0,6 of 9
+UFC 1: The Beginning,Gerard Gordeau vs. Kevin Rosier,Round 1,Kevin Rosier,0,0 of 3,0%,0 of 3,0 of 0,---,0,0,--,0 of 1,0 of 1,0 of 1,0 of 3,0 of 0,0 of 0
+UFC 1: The Beginning,Ken Shamrock vs. Patrick Smith,Round 1,Ken Shamrock,0,1 of 1,100%,4 of 4,1 of 2,50%,2,0,--,1 of 1,0 of 0,0 of 0,0 of 0,0 of 0,1 of 1
+UFC 1: The Beginning,Ken Shamrock vs. Patrick Smith,Round 1,Patrick Smith,0,4 of 8,50%,16 of 20,0 of 0,---,0,0,--,1 of 4,1 of 1,2 of 3,1 of 1,1 of 1,2 of 6
+UFC 1: The Beginning,Royce Gracie vs. Art Jimmerson,Round 1,Royce Gracie,0,0 of 3,0%,4 of 7,1 of 1,100%,0,0,--,0 of 1,0 of 0,0 of 2,0 of 3,0 of 0,0 of 0
+UFC 1: The Beginning,Royce Gracie vs. Art Jimmerson,Round 1,Art Jimmerson,0,0 of 0,---,0 of 0,0 of 0,---,0,0,--,0 of 0,0 of 0,0 of 0,0 of 0,0 of 0,0 of 0
+UFC 1: The Beginning,Kevin Rosier vs. Zane Frazier,Round 1,Kevin Rosier,2,15 of 27,55%,38 of 53,0 of 0,---,0,0,--,12 of 23,3 of 4,0 of 0,4 of 10,4 of 9,7 of 8
+UFC 1: The Beginning,Kevin Rosier vs. Zane Frazier,Round 1,Zane Frazier,0,12 of 28,42%,13 of 29,0 of 0,---,0,0,--,7 of 19,3 of 6,2 of 3,0 of 7,10 of 19,2 of 2
+UFC 1: The Beginning,Gerard Gordeau vs. Teila Tuli,Round 1,Gerard Gordeau,0,3 of 5,60%,3 of 5,0 of 0,---,0,0,--,3 of 5,0 of 0,0 of 0,1 of 3,0 of 0,2 of 2
+UFC 1: The Beginning,Gerard Gordeau vs. Teila Tuli,Round 1,Teila Tuli,0,0 of 1,0%,0 of 1,0 of 1,0%,0,0,--,0 of 1,0 of 0,0 of 0,0 of 1,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jiri Prochazka vs. Navajo Stirling,Round 1,Jiri Prochazka,0.0,11 of 25,44%,11 of 25,0 of 0,---,0.0,0.0,0:18,4 of 16,0 of 0,7 of 9,11 of 25,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jiri Prochazka vs. Navajo Stirling,Round 2,Jiri Prochazka,0.0,12 of 20,60%,15 of 23,0 of 0,---,0.0,0.0,0:00,7 of 15,0 of 0,5 of 5,11 of 19,1 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jiri Prochazka vs. Navajo Stirling,Round 1,Navajo Stirling,0.0,26 of 51,50%,27 of 53,0 of 0,---,0.0,0.0,0:00,1 of 13,4 of 10,21 of 28,26 of 51,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jiri Prochazka vs. Navajo Stirling,Round 2,Navajo Stirling,1.0,22 of 43,51%,24 of 45,0 of 0,---,0.0,0.0,0:08,7 of 23,5 of 6,10 of 14,17 of 37,3 of 4,2 of 2
+UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 1,Aljamain Sterling,0.0,11 of 38,28%,11 of 38,0 of 3,0%,0.0,0.0,0:00,5 of 24,2 of 6,4 of 8,11 of 38,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 2,Aljamain Sterling,0.0,13 of 30,43%,35 of 53,1 of 4,25%,0.0,0.0,1:33,3 of 19,9 of 10,1 of 1,9 of 24,4 of 6,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 3,Aljamain Sterling,0.0,8 of 25,32%,28 of 47,0 of 5,0%,0.0,0.0,1:59,3 of 16,3 of 6,2 of 3,8 of 23,0 of 2,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 1,Kevin Vallejos,0.0,10 of 36,27%,10 of 36,0 of 0,---,0.0,0.0,0:00,1 of 25,5 of 7,4 of 4,10 of 36,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 2,Kevin Vallejos,0.0,12 of 28,42%,31 of 48,0 of 0,---,0.0,0.0,0:49,8 of 21,3 of 6,1 of 1,10 of 26,1 of 1,1 of 1
+UFC Fight Night: Prochazka vs. Stirling,Aljamain Sterling vs. Kevin Vallejos,Round 3,Kevin Vallejos,0.0,15 of 30,50%,20 of 35,0 of 1,0%,0.0,0.0,0:09,7 of 21,4 of 5,4 of 4,15 of 30,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 1,Dan Hooker,0.0,30 of 68,44%,30 of 68,0 of 0,---,0.0,0.0,0:00,7 of 32,8 of 20,15 of 16,30 of 68,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 2,Dan Hooker,0.0,51 of 93,54%,64 of 106,0 of 0,---,0.0,0.0,0:00,34 of 73,4 of 6,13 of 14,48 of 89,3 of 4,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 3,Dan Hooker,0.0,65 of 120,54%,66 of 123,0 of 0,---,0.0,0.0,0:00,51 of 101,5 of 9,9 of 10,65 of 117,0 of 3,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 1,Brian Ortega,0.0,12 of 34,35%,12 of 34,1 of 2,50%,0.0,0.0,0:06,3 of 19,5 of 11,4 of 4,12 of 34,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 2,Brian Ortega,0.0,25 of 59,42%,27 of 61,0 of 5,0%,0.0,0.0,0:58,12 of 43,9 of 12,4 of 4,23 of 56,2 of 3,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Dan Hooker vs. Brian Ortega,Round 3,Brian Ortega,0.0,33 of 93,35%,34 of 94,1 of 4,25%,1.0,0.0,0:38,29 of 89,2 of 2,2 of 2,32 of 89,1 of 4,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 1,Kyoji Horiguchi,0.0,5 of 17,29%,18 of 30,1 of 1,100%,1.0,0.0,0:34,3 of 11,1 of 1,1 of 5,4 of 16,1 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 2,Kyoji Horiguchi,0.0,4 of 6,66%,53 of 59,0 of 0,---,0.0,0.0,0:00,3 of 4,0 of 0,1 of 2,4 of 6,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 3,Kyoji Horiguchi,0.0,8 of 17,47%,87 of 96,0 of 0,---,1.0,1.0,0:15,8 of 17,0 of 0,0 of 0,7 of 16,1 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 1,Asu Almabayev,0.0,5 of 19,26%,6 of 20,1 of 1,100%,0.0,0.0,1:17,1 of 12,1 of 1,3 of 6,5 of 19,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 2,Asu Almabayev,0.0,0 of 3,0%,7 of 11,3 of 4,75%,0.0,0.0,4:34,0 of 3,0 of 0,0 of 0,0 of 3,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Kyoji Horiguchi vs. Asu Almabayev,Round 3,Asu Almabayev,0.0,3 of 9,33%,9 of 18,3 of 4,75%,0.0,0.0,3:52,1 of 6,1 of 1,1 of 2,2 of 7,1 of 2,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 1,Jared Cannonier,0.0,11 of 39,28%,12 of 40,0 of 0,---,0.0,0.0,0:03,6 of 33,3 of 3,2 of 3,11 of 39,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 2,Jared Cannonier,0.0,3 of 13,23%,5 of 17,0 of 0,---,0.0,0.0,0:00,2 of 9,0 of 2,1 of 2,3 of 13,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 3,Jared Cannonier,0.0,6 of 21,28%,8 of 23,0 of 0,---,0.0,0.0,0:00,5 of 17,1 of 4,0 of 0,6 of 21,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 1,Ikram Aliskerov,0.0,30 of 59,50%,30 of 60,0 of 0,---,0.0,0.0,0:03,15 of 39,11 of 16,4 of 4,27 of 55,3 of 4,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 2,Ikram Aliskerov,0.0,4 of 10,40%,18 of 26,2 of 2,100%,2.0,0.0,3:17,2 of 7,1 of 2,1 of 1,4 of 10,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jared Cannonier vs. Ikram Aliskerov,Round 3,Ikram Aliskerov,0.0,5 of 10,50%,22 of 28,2 of 4,50%,1.0,0.0,3:35,4 of 9,1 of 1,0 of 0,4 of 9,1 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 1,Aleksandre Topuria,0.0,18 of 37,48%,18 of 37,0 of 0,---,0.0,0.0,0:00,17 of 36,0 of 0,1 of 1,18 of 37,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 2,Aleksandre Topuria,0.0,24 of 51,47%,24 of 51,0 of 0,---,0.0,0.0,0:00,17 of 41,1 of 2,6 of 8,21 of 48,3 of 3,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 3,Aleksandre Topuria,0.0,23 of 61,37%,25 of 63,0 of 0,---,0.0,0.0,0:06,13 of 48,5 of 6,5 of 7,20 of 56,3 of 5,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 1,Santiago Luna,0.0,40 of 121,33%,45 of 128,0 of 1,0%,0.0,0.0,0:00,27 of 107,7 of 8,6 of 6,36 of 111,4 of 10,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 2,Santiago Luna,0.0,55 of 137,40%,64 of 147,0 of 0,---,0.0,0.0,0:00,42 of 121,3 of 5,10 of 11,51 of 129,4 of 8,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Aleksandre Topuria vs. Santiago Luna,Round 3,Santiago Luna,0.0,47 of 105,44%,50 of 108,0 of 0,---,0.0,0.0,0:00,42 of 97,2 of 4,3 of 4,43 of 101,4 of 4,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 1,Shamil Gaziev,0.0,8 of 17,47%,10 of 19,0 of 0,---,0.0,0.0,1:11,3 of 11,5 of 6,0 of 0,4 of 11,4 of 6,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 2,Shamil Gaziev,0.0,4 of 16,25%,15 of 27,0 of 0,---,0.0,0.0,0:48,3 of 15,1 of 1,0 of 0,4 of 15,0 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 3,Shamil Gaziev,0.0,3 of 9,33%,6 of 13,0 of 0,---,0.0,0.0,0:43,2 of 5,0 of 3,1 of 1,2 of 7,1 of 2,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 1,Tallison Teixeira,0.0,18 of 37,48%,33 of 53,0 of 0,---,0.0,0.0,0:00,2 of 11,8 of 18,8 of 8,17 of 35,1 of 2,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 2,Tallison Teixeira,0.0,16 of 45,35%,25 of 56,0 of 0,---,0.0,0.0,0:00,1 of 18,5 of 14,10 of 13,16 of 43,0 of 2,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Shamil Gaziev vs. Tallison Teixeira,Round 3,Tallison Teixeira,0.0,13 of 32,40%,22 of 41,0 of 1,0%,0.0,0.0,0:00,3 of 12,7 of 14,3 of 6,12 of 31,1 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 1,Amir Albazi,0.0,23 of 40,57%,23 of 40,1 of 2,50%,0.0,0.0,0:05,13 of 26,4 of 6,6 of 8,22 of 38,1 of 2,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 2,Amir Albazi,0.0,2 of 5,40%,27 of 34,3 of 4,75%,0.0,1.0,2:38,2 of 5,0 of 0,0 of 0,2 of 5,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 3,Amir Albazi,0.0,4 of 6,66%,30 of 38,3 of 4,75%,1.0,0.0,3:36,3 of 4,1 of 1,0 of 1,3 of 5,1 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 1,Alessandro Costa,0.0,7 of 30,23%,7 of 30,0 of 0,---,0.0,0.0,0:00,4 of 23,1 of 1,2 of 6,7 of 30,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 2,Alessandro Costa,1.0,6 of 12,50%,48 of 70,5 of 5,100%,0.0,0.0,1:49,5 of 11,1 of 1,0 of 0,5 of 9,1 of 3,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Amir Albazi vs. Alessandro Costa,Round 3,Alessandro Costa,0.0,0 of 4,0%,2 of 6,0 of 0,---,0.0,0.0,0:00,0 of 3,0 of 0,0 of 1,0 of 3,0 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 1,Jake Matthews,0.0,9 of 40,22%,9 of 43,1 of 1,100%,0.0,0.0,0:21,5 of 36,4 of 4,0 of 0,8 of 38,1 of 2,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 2,Jake Matthews,0.0,5 of 17,29%,16 of 28,0 of 0,---,1.0,0.0,0:00,4 of 15,1 of 2,0 of 0,5 of 17,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 3,Jake Matthews,0.0,4 of 14,28%,27 of 40,0 of 0,---,0.0,0.0,0:11,4 of 14,0 of 0,0 of 0,3 of 11,1 of 3,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 1,Tahir Abdullayev,0.0,18 of 43,41%,24 of 52,1 of 1,100%,0.0,1.0,1:19,15 of 37,1 of 1,2 of 5,12 of 35,3 of 3,3 of 5
+UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 2,Tahir Abdullayev,0.0,14 of 23,60%,27 of 39,2 of 3,66%,0.0,0.0,3:44,12 of 21,1 of 1,1 of 1,6 of 13,2 of 3,6 of 7
+UFC Fight Night: Prochazka vs. Stirling,Jake Matthews vs. Tahir Abdullayev,Round 3,Tahir Abdullayev,0.0,0 of 6,0%,12 of 22,2 of 3,66%,0.0,0.0,3:59,0 of 5,0 of 1,0 of 0,0 of 4,0 of 0,0 of 2
+UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 1,Nikolas Motta,0.0,0 of 1,0%,0 of 1,0 of 0,---,0.0,0.0,0:00,0 of 1,0 of 0,0 of 0,0 of 1,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 2,Nikolas Motta,1.0,7 of 44,15%,12 of 49,0 of 0,---,0.0,0.0,0:06,5 of 42,1 of 1,1 of 1,4 of 39,0 of 0,3 of 5
+UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 3,Nikolas Motta,0.0,7 of 40,17%,7 of 40,0 of 0,---,0.0,0.0,0:00,5 of 38,2 of 2,0 of 0,7 of 39,0 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 1,Dom Mar Fan,0.0,7 of 11,63%,56 of 80,2 of 2,100%,0.0,0.0,4:45,7 of 11,0 of 0,0 of 0,0 of 1,0 of 0,7 of 10
+UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 2,Dom Mar Fan,0.0,29 of 53,54%,32 of 56,0 of 4,0%,0.0,0.0,0:43,19 of 41,6 of 8,4 of 4,26 of 48,3 of 5,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Nikolas Motta vs. Dom Mar Fan,Round 3,Dom Mar Fan,0.0,23 of 46,50%,23 of 46,2 of 3,66%,0.0,0.0,0:33,19 of 40,3 of 5,1 of 1,23 of 45,0 of 0,0 of 1
+UFC Fight Night: Prochazka vs. Stirling,Diyar Nurgozhay vs. Alik Lorenz,Round 1,Diyar Nurgozhay,0.0,23 of 38,60%,40 of 64,2 of 5,40%,0.0,0.0,2:36,11 of 23,7 of 8,5 of 7,16 of 27,3 of 5,4 of 6
+UFC Fight Night: Prochazka vs. Stirling,Diyar Nurgozhay vs. Alik Lorenz,Round 2,Diyar Nurgozhay,1.0,14 of 18,77%,21 of 30,0 of 0,---,0.0,0.0,0:15,14 of 18,0 of 0,0 of 0,1 of 2,0 of 0,13 of 16
+UFC Fight Night: Prochazka vs. Stirling,Diyar Nurgozhay vs. Alik Lorenz,Round 1,Alik Lorenz,0.0,16 of 37,43%,20 of 42,0 of 0,---,0.0,0.0,0:00,15 of 35,0 of 1,1 of 1,16 of 36,0 of 1,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Diyar Nurgozhay vs. Alik Lorenz,Round 2,Alik Lorenz,0.0,2 of 2,100%,2 of 3,0 of 0,---,0.0,0.0,0:00,2 of 2,0 of 0,0 of 0,2 of 2,0 of 0,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Shoaib Yousaf vs. John Mitchell,Round 1,Shoaib Yousaf,0.0,16 of 38,42%,20 of 42,0 of 1,0%,0.0,0.0,0:13,7 of 28,3 of 3,6 of 7,14 of 35,2 of 3,0 of 0
+UFC Fight Night: Prochazka vs. Stirling,Shoaib Yousaf vs. John Mitchell,Round 1,John Mitchell,1.0,26 of 35,74%,28 of 37,0 of 1,0%,0.0,0.0,0:46,19 of 28,6 of 6,1 of 1,24 of 33,1 of 1,1 of 1
 UFC 334: Gane vs. Hokit,Ciryl Gane vs. Josh Hokit,Round 1,Ciryl Gane,0.0,41 of 65,63%,41 of 66,0 of 0,---,0.0,0.0,0:03,34 of 56,7 of 9,0 of 0,39 of 61,2 of 4,0 of 0
 UFC 334: Gane vs. Hokit,Ciryl Gane vs. Josh Hokit,Round 2,Ciryl Gane,0.0,56 of 86,65%,62 of 93,0 of 0,---,0.0,0.0,0:00,48 of 77,8 of 9,0 of 0,52 of 75,4 of 11,0 of 0
 UFC 334: Gane vs. Hokit,Ciryl Gane vs. Josh Hokit,Round 3,Ciryl Gane,0.0,30 of 43,69%,37 of 54,0 of 0,---,0.0,0.0,0:00,22 of 35,8 of 8,0 of 0,20 of 33,10 of 10,0 of 0
