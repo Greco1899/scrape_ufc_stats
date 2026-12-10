@@ -14,6 +14,27 @@ import requests
 from bs4 import BeautifulSoup
 import itertools
 import string
+from urllib.parse import urljoin
+
+# base url used for all stored urls in the data files
+# ufcstats.com switched to relative links (e.g. '/event-details/...') in late 2026,
+# so every scraped link is normalised back to this absolute form to stay
+# consistent with existing data and to be navigable
+BASE_URL = 'http://ufcstats.com/'
+
+def absolute_url(href: str) -> str:
+    '''
+    convert a scraped link to the absolute http://ufcstats.com/... form used in the data files
+
+    arguments:
+    href (str): link as found in the page, relative or absolute
+
+    returns:
+    absolute url, e.g. '/fighter-details/93fe7332d16c6ad9' -> 'http://ufcstats.com/fighter-details/93fe7332d16c6ad9'
+    '''
+    url = urljoin(BASE_URL, href.strip())
+    # keep the historical scheme and host so urls match existing rows
+    return re.sub(r'^https?://(www\.)?ufcstats\.com/', BASE_URL, url)
 
 
 
@@ -64,7 +85,7 @@ def parse_event_details(soup: BeautifulSoup) -> pd.DataFrame:
     # extract event name and urls
     for tag in soup.find_all('a', class_='b-link b-link_style_black'):
         event_names.append(tag.text.strip())
-        event_urls.append(tag['href'])
+        event_urls.append(absolute_url(tag['href']))
 
     # extract event dates
     for tag in soup.find_all('span', class_='b-statistics__date'):
@@ -110,8 +131,12 @@ def parse_fight_details(soup: BeautifulSoup) -> pd.DataFrame:
     # create empty list to store fight urls
     fight_urls = []
     # extract all fight detail urls for further parsing
-    for tag in soup.find_all('tr', class_='b-fight-details__table-row b-fight-details__table-row__hover js-fight-details-click'):
-        fight_urls.append(tag['data-link'])
+    # rows were 'js-fight-details-click' with data-link, now 'row-clickable' with data-href,
+    # so match any row linking to a fight
+    for tag in soup.find_all('tr', class_='b-fight-details__table-row__hover'):
+        link = tag.get('data-href') or tag.get('data-link')
+        if link and 'fight-details/' in link:
+            fight_urls.append(absolute_url(link))
 
     # create an empty list to store fighters in an event
     fighters_in_event = []
@@ -510,6 +535,17 @@ def parse_fighter_details(soup: BeautifulSoup, fighter_details_column_names: Lis
     returns:
     a dataframe of fighter details
     '''
+    # ufcstats.com returns an empty table for some 'page=all' listings that are too large
+    # (e.g. char=s since late 2026), while the numbered pages still work.
+    # if no fighters are found but the page shows pagination, parse each numbered page instead
+    if not soup.find_all('a', class_='b-link b-link_style_black'):
+        page_urls = _paginated_fighter_urls(soup)
+        if page_urls:
+            return pd.concat(
+                [parse_fighter_details(get_soup(url), fighter_details_column_names) for url in page_urls],
+                ignore_index=True
+            ).drop_duplicates(subset=fighter_details_column_names[-1])
+
     # parse fighter name
     # create empty list to store fighters' names
     fighter_names = []
@@ -525,7 +561,7 @@ def parse_fighter_details(soup: BeautifulSoup, fighter_details_column_names: Lis
     for tag in soup.find_all('a', class_='b-link b-link_style_black'):
         # append url to list_of_fighter_urls
         # each tag will have three urls that are duplicated
-        fighter_urls.append(tag['href'])
+        fighter_urls.append(absolute_url(tag['href']))
 
     # zip fighter's first name, last name, nickname, and url into a list of tuples
     # zip items in sets of threes
@@ -538,6 +574,31 @@ def parse_fighter_details(soup: BeautifulSoup, fighter_details_column_names: Lis
     
     # return
     return fighter_details_df
+
+
+
+# build the numbered page urls of a fighters listing from its pagination links
+def _paginated_fighter_urls(soup: BeautifulSoup) -> List[str]:
+    '''
+    find the numbered pagination links of a fighters listing page
+    and return the urls of every page from 1 to the last page
+
+    arguments:
+    soup (html): output of get_soup() for a fighters listing page
+
+    returns:
+    a list of urls, empty if the page has no numbered pagination
+    '''
+    char = None
+    last_page = 0
+    for tag in soup.find_all('a', href=True):
+        match = re.search(r'/statistics/fighters\?char=([a-z])&page=(\d+)', tag['href'])
+        if match:
+            char = match.group(1)
+            last_page = max(last_page, int(match.group(2)))
+    if not char:
+        return []
+    return [BASE_URL+'statistics/fighters?char='+char+'&page='+str(page) for page in range(1, last_page+1)]
 
 
 
